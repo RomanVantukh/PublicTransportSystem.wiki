@@ -1,0 +1,1 @@
+Public Transport System is a desktop application that represent information about some transport company. You can view route numbers, bus numbers, bus stations related to some route, arrival and departure time for some route. This application help passangers find route, find out arrival and departure time and bus station related to some route.
