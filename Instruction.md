@@ -2,7 +2,7 @@ Steps:
 * Download and install Microsoft SQL Server 2014 and Microsoft SQL Server 2014 Management Studio from https://www.microsoft.com/en-US/download/details.aspx?id=42299
 * Open Microsoft SQL Server 2014 Management Studio and create "PTS" database
 * From PTS\PTS.Database open in Microsoft SQL Server 2014 Management Studio files: create.sql, procs.sql, insert.sql
-* Debug files by **next order**: create.sql, procs.sql, insert.sql
+* Execute files by **next order**: create.sql, procs.sql, insert.sql
 * Download and install Microsoft Visual Studio 2015 from https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx
 * Open PTS\PTS.sln using Microsoft Visual Studio 2015
 * Open App.config in PTS.DesktopUI project
